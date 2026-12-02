@@ -1,9 +1,7 @@
 package com.vi.gta.entities;
 
 
-//@Entity
 public class Personagem {
-//@Id @GeneratedValue(strategy = GenerationType.IDENTITY)
     private int id;
     private String nome;
     private String categoria;
@@ -11,14 +9,7 @@ public class Personagem {
     private String apelido;
     private String descricao;
 
-    public Personagem(){}
-
-    public Personagem(String nome, String categoria, String imagem, String apelido, String descricao) {
-        this.nome = nome;
-        this.categoria = categoria;
-        this.imagem = imagem;
-        this.apelido = apelido;
-        this.descricao = descricao;
+    public Personagem() {
     }
 
     public Personagem(int id, String nome, String categoria, String imagem, String apelido, String descricao) {

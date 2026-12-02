@@ -31,9 +31,4 @@ public class PersonagemController {
         service.deletar(id);
     }
 
-//    @PutMapping("/{id}")
-//    public void alterar(@PathVariable int id
-//            , @RequestBody Personagem p){
-//        service.alterar(id,p);
-//    }
 }

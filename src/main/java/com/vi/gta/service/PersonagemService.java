@@ -24,13 +24,5 @@ List<Personagem> repo = new ArrayList<>();
         repo.remove (id);
     }
 
-    // Alterar
-    //@Transactional
-//    public void alterar(int id, Personagem p){
-//        Personagem personagem = repo.getReferenceById(id);
-//        personagem.setNome(p.getNome());
-//        personagem.setApelido(p.getApelido());
-//        personagem.setCategoria(p.getCategoria());
-//        personagem.setDescricao(p.getDescricao());
-//    }
+
 }
